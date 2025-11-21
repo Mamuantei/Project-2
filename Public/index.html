@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LuxTask — Premium Microtasks</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    <!-- Top bar -->
+    <header class="topbar">
+      <div class="brand" id="brandClick" role="button" tabindex="0" aria-label="LuxTask Home">
+        <div class="logo">LT</div>
+        <div class="brand-text">
+          <div class="brand-title">LuxTask</div>
+          <div class="brand-sub">Premium microtasks — earn daily</div>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <div id="balance" class="balance" aria-live="polite">₹0.00</div>
+        <button id="btnSign" class="btn btn-outline" aria-haspopup="dialog">Sign in</button>
+      </div>
+    </header>
+
+    <!-- SPA view -->
+    <main id="view" class="view" role="main"></main>
+
+    <!-- Bottom navigation -->
+    <nav class="bottom-nav" role="navigation" aria-label="Primary">
+      <button class="nav-btn" data-route="#/home" id="navHome" aria-label="Home">Home</button>
+      <button class="nav-btn" data-route="#/tasks" id="navTasks" aria-label="Tasks">Tasks</button>
+      <button class="nav-btn" data-route="#/submit" id="navSubmit" aria-label="Submit">Submit</button>
+      <button class="nav-btn" data-route="#/account" id="navAccount" aria-label="Account">Account</button>
+    </nav>
+
+    <!-- Modal -->
+    <div id="modal" class="modal-backdrop" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-modal="true" id="modalCard"></div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+    </html>
+    
